@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Скандинавский рогалик")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+67cf18b7b378b0a0204e46e5e77f88bd7abd7a8b")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84594b5ad01aa85db8458c3c0457a90c735941f9")]
 [assembly: System.Reflection.AssemblyProductAttribute("Скандинавский рогалик")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Скандинавский рогалик")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
